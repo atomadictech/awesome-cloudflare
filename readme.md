@@ -151,6 +151,8 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 ### AI
 
 - [Moltworker](https://github.com/cloudflare/moltworker) - Run Moltbot (formely Clawdbot) on Cloudflare Workers.
+- [Atomadic](https://atomadic.tech) - Formally verified AI safety APIs running on Cloudflare Workers. 116+ endpoints: trust scoring, DeFi optimization, VRF gaming, MEV protection. x402 USDC micropayments.
+- [Atomadic](https://atomadic.tech) - Formally verified AI safety APIs running on Cloudflare Workers. 116+ endpoints: trust scoring, DeFi optimization, VRF gaming, MEV protection. x402 USDC micropayments.
 
 ## Other
 
